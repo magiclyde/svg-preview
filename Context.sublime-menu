@@ -1,0 +1,4 @@
+[
+    { "command": "svg_preview", "caption": "SVG Preview" },
+    { "command": "svg_preview_toggle_auto", "caption": "SVG Preview: Toggle Auto Refresh" }
+]

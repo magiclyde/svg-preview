@@ -1,0 +1,22 @@
+{
+    // 转换器：rsvg-convert（推荐）| inkscape | magick，可填完整路径。
+    "converter": "rsvg-convert",
+
+    // 放大倍数（影响 PNG 分辨率）。
+    "zoom": 1.0,
+
+    // 打开 .svg 时自动弹出预览。
+    "auto_preview": true,
+
+    // 保存后刷新预览。
+    "refresh_on_save": true,
+
+    // 编辑时实时刷新（仅在预览弹窗已打开时）。
+    "refresh_on_modified": true,
+
+    // 编辑防抖间隔（秒）。
+    "modified_debounce": 0.8,
+
+    // 弹窗背景色（空 = 默认；SVG 透明处显示该颜色），如 "#ffffff"。
+    "popup_background": ""
+}

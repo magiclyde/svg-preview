@@ -1,0 +1,4 @@
+[
+    { "keys": ["super+shift+v"], "command": "svg_preview" },
+    { "keys": ["super+alt+v"], "command": "svg_preview_toggle_auto" }
+]
